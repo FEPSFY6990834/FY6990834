@@ -48,7 +48,182 @@ p.ex1 {
 </style>
 <body style="background-color:#FFFFFF;margin-left:50px;">
 
-    <hr>
+<!-- Table of contents -->
+<table>
+  <tr>
+    <th><h3>Table of contents</h3></th>
+  </tr>
+  <tr>
+    <td><a href="#Abstract">Abstract</a></td>
+  </tr>
+  <tr>
+    <td><a href="#Introduction">1. Introduction: High-Performance Electric Vehicles' Weight Challenges</a></td>
+  </tr>
+  <tr>
+    <td><a href="#Analysis">2. Degradation Mechanisms Under Track Conditions</a></td>
+  </tr>
+  <tr>
+    <td><a href="#Solutions">3. Material Engineering Solutions for Durability</a></td>
+  </tr>
+  <tr>
+    <td><a href="#Conclusion">4. Conclusion</a></td>
+  </tr>
+  <tr>
+    <td><a href="#References">References</a></td>
+  </tr>
+</table>
+
+<hr>
 <h3 id="Abstract">Abstract</h3>
 <p class="ex1">
 <pre>
+To achieve optimum track dynamics, next-generation hypercars require ultra-lightweight engines that conventional electric 
+car batteries are incapable of supplying. An effective lightweight substitute is offered by hydrogen fuel cells, which 
+generate electricity by combining hydrogen fuel with oxygen. Nevertheless, the internal components of the fuel cell stack 
+may quickly deteriorate due to the intense heat and fast acceleration of driving a hypercar. To address this durability 
+issue, this article assesses material engineering solutions. This study illustrates how advanced materials can unlock 
+lightweight, dependable, zero-emission hypercars by looking at how incorporating platinum and cobalt preserves the 
+catalyst layer, the part that drives the chemical reaction, and how the addition of nanoparticles keeps the electrolyte 
+membrane from drying under thermal pressure.
+</pre>
+</p>
+
+<hr>
+<h3 id="Introduction">1. Introduction: High-Performance Electric Vehicles' Weight Challenges</h3>
+<p class="ex1">
+<pre>
+The primary challenge of agility, braking effectiveness, and turning speed in motorsport and high-performance car 
+engineering is mass. The lithium-ion battery packs in traditional battery-electric vehicles (BEVs) have poor gravimetric 
+energy density, which means they store comparatively less energy per kilogram of weight, given the fact that BEVs provide 
+instant torque (<a href="#ref1">Lima, Amorim and Liberato, 2026</a>). The handling mechanics of a hypercar are seriously 
+compromised when a battery pack is scaled up to withstand extended, high-speed track driving, adding up to hundreds of 
+kilograms (<a href="#ref1">Lima, Amorim and Liberato, 2026</a>).
+
+Fuel cells with proton exchange membranes (PEMs) present an emission-free substitute for bulky battery packs. An 
+electrochemical device known as a PEM fuel cell transforms the chemical energy of hydrogen gas and oxygen into heat, 
+water and electricity without the need for combustion (<a href="#ref3">Larminie and Dicks, 2003</a>). A hydrogen powertrain can greatly 
+reduce the weight in general of a vehicle while permitting quick refuelling since compressed hydrogen contains far more 
+energy per unit mass than lithium-ion cells (<a href="#ref1">Lima, Amorim and Liberato, 2026</a>). Still, the conversion of 
+PEM fuel cells from regular passenger cars to hypercars with a track focus result in severe operational stresses that 
+quickly damage internal parts (<a href="#ref2">Mo et al., 2023</a>).
+</pre>
+</p>
+
+<hr>
+<h3 id="Analysis">2. Degradation Mechanisms Under Track Conditions</h3>
+<p class="ex1">
+<pre>
+Two elements within a PEM fuel cell stack (a series of cells linked together to produce high voltage) control performance: 
+the catalyst layer and polymer electrolyte membrane (<a href="#ref3">Larminie and Dicks, 2003</a>). Under normal road driving these 
+materials have stable thermal and electrical limits. On track use rapid acceleration demands short spikes in electrical 
+current while sustained high power output produces intense waste heat (<a href="#ref2">Mo et al., 2023</a>).
+
+This harsh environment causes two primary failure modes:
+
+Catalyst Dissolution and Sintering: The catalyst layer contains precious metals that accelerate the electrochemical 
+reaction between hydrogen and oxygen (<a href="#ref2">Mo et al., 2023</a>; <a href="#ref3">Larminie and Dicks, 2003</a>). When hard acceleration 
+occurs rapidly varying voltages cause platinum particles to dissolve or clump together (sinter) &mdash; shrinking the active 
+surface area permanently reducing power output (<a href="#ref4">Zhang, 2008</a>).
+
+Membrane Dehydration: The polymer electrolyte membrane is a thin plastic-like film that carries positively charged 
+hydrogen ions (protons) from one side of the cell to the other while blocking electrons (<a href="#ref3">Larminie and Dicks, 2003</a>). In 
+order to conduct protons effectively this membrane needs to be hydrated with water (<a href="#ref2">Mo et al., 2023</a>). Track 
+temperatures above ambient evaporate this moisture so the membrane dries out, shrinks, and cracks microscopically 
+(<a href="#ref2">Mo et al., 2023</a>).
+</pre>
+</p>
+
+<hr>
+<h3 id="Solutions">3. Material Engineering Solutions for Durability</h3>
+<p class="ex1">
+<pre>
+To prevent premature stack failure without adding heavy cooling hardware materials scientists have engineered targeted 
+upgrades at the nanoscale (Table 1).
+</pre>
+</p>
+
+<p class="ex1"><b>Table 1: Summary of track-induced degradation mechanisms and material engineering solutions in automotive PEM fuel cells (<a href="#ref2">Mo et al., 2023</a>; <a href="#ref4">Zhang, 2008</a>).</b></p>
+<table>
+  <tr>
+    <th>Fuel cell component</th>
+    <th>Primary track stress</th>
+    <th>Failure mechanism</th>
+    <th>Material engineering solution</th>
+    <th>Operational benefit</th>
+  </tr>
+  <tr>
+    <td>Catalyst Layer</td>
+    <td>Rapid voltage spikes during acceleration</td>
+    <td>Platinum dissolution and particle clumping (sintering)</td>
+    <td>Pt-cobalt (Pt-Co) bimetallic alloys</td>
+    <td>Increases reaction speed and resists structural breakdown (<a href="#ref4">Zhang, 2008</a>)</td>
+  </tr>
+  <tr>
+    <td>Electrolyte Membrane</td>
+    <td>High operating temperatures sustained</td>
+    <td>Moisture evaporation and membrane cracking</td>
+    <td>Hygroscopic metal-oxide nanoparticles like Silicon and Titanium dioxide</td>
+    <td>Holds water internally to maintain proton conductivity (<a href="#ref2">Mo et al., 2023</a>)</td>
+  </tr>
+</table>
+
+<p class="ex1">
+<pre>
+3.1 Platinum-Cobalt Alloy Catalysts
+
+Traditional PEM fuel cells use pure platinum nanoparticles dispersed across a carbon support to drive the oxygen 
+reduction reaction at the cathode (<a href="#ref3">Larminie and Dicks, 2003</a>). Pure platinum is expensive and prone to sintering under 
+high load cycling so engineers alloy platinum with transition metals like cobalt now (<a href="#ref4">Zhang, 2008</a>).
+
+Adding cobalt changes the spacing between atoms in platinum crystal lattice so that there is a stronger electronic bond 
+holding catalyst particles in place (<a href="#ref4">Zhang, 2008</a>). That structural stability keeps nanoparticles from migrating and 
+clumping together during rapid throttle transitions (<a href="#ref4">Zhang, 2008</a>). Platinum-cobalt (Pt-Co) alloys are also more 
+catalytic than pure platinum so hypercar manufacturers can have greater power density with less precious metal overall 
+(<a href="#ref4">Zhang, 2008</a>; <a href="#ref1">Lima, Amorim and Liberato, 2026</a>).
+
+3.2 Nanoparticle-reinforced electrolyte membranes
+
+To prevent dehydration of the membrane at temperatures above 90 &deg;C engineers modify the standard perfluorosulfonic acid 
+(PFSA) polymer membrane (<a href="#ref3">Larminie and Dicks, 2003</a>; <a href="#ref2">Mo et al., 2023</a>). Hygroscopic (water attracting) 
+inorganic nanoparticles (silicon dioxide (SiO<sub>2</sub>) or titanium dioxide (TiO<sub>2</sub>)) are directly embedded into the polymer matrix 
+to form a composite membrane that can trap water molecules at the micro scale (<a href="#ref2">Mo et al., 2023</a>).
+
+These embedded nanoparticles serve as internal moisture reservoirs so that the membrane stays hydrated when waste heat 
+ramps up during sustained high-speed laps (<a href="#ref2">Mo et al., 2023</a>). The inorganic filler also mechanically stiffens 
+the thin polymer film so swelling and physical tearing are reduced when the fuel cell cycles between cold starts and 
+peak thermal loads repeatedly (<a href="#ref2">Mo et al., 2023</a>).
+</pre>
+</p>
+
+<hr>
+<h3 id="Conclusion">4. Conclusion</h3>
+<p class="ex1">
+<pre>
+Moving hypercars to zero emission powertrains means overcoming severe weight penalties of lithium-ion batteries 
+(<a href="#ref1">Lima, Amorim and Liberato, 2026</a>). Hydrogen PEM fuel cells have the high energy density required for agile 
+track performance, but extreme heat and rapid load changes shorten the life of the stack (<a href="#ref2">Mo et al., 2023</a>). 
+Alloying platinum with cobalt stabilizes the catalyst layer (<a href="#ref4">Zhang, 2008</a>) and embedding water retaining nanoparticles 
+in the electrolyte membrane (<a href="#ref2">Mo et al., 2023</a>) allows material engineers to prevent rapid component 
+degradation. Taken together these show how nanoscale material design can unlock lightweight, durable, zero-emission 
+hypercars.
+</pre>
+</p>
+
+<hr>
+<h3 id="References">References</h3>
+<p class="ex1">
+<pre>
+<span id="ref3">Larminie, J. and Dicks, A. (2003) <i>Fuel cell systems explained</i>. 2nd edn. Chichester: John Wiley &amp; Sons. Available at: <a href="https://wiley.com/en-be/fuel-cell-systems-explained-2nd-edition-p-9781118878330" target="_blank">https://wiley.com/en-be/fuel-cell-systems-explained-2nd-edition-p-9781118878330</a> (Accessed: 11 December 2026).</span>
+
+<span id="ref1">Lima, F., Amorim, V. and Liberato, M.L.R. (2026) 'Hydrogen fuel cells and electric vehicles: a systematic review for sustainable mobility', <i>Energies</i>, 19(11), p. 2557. Available at: <a href="https://mdpi.com/1996-1073/19/11/2557" target="_blank">https://mdpi.com/1996-1073/19/11/2557</a> (Accessed: 11 December 2026).</span>
+
+<span id="ref2">Mo, S., Du, L., Huang, Z., Chen, J., Zhou, Y., Wu, P., Meng, L., Wang, N., Xing, L., Zhao, M., Yang, Y., Tang, J., Zou, Y. and Ye, S. (2023) 'Recent advances on PEM fuel cells: from key materials to membrane electrode assembly', <i>Electrochemical Energy Reviews</i>, 6(1), p. 28. Available at: <a href="https://springer.com/article/10.1007/s41918-023-00190-w" target="_blank">https://springer.com/article/10.1007/s41918-023-00190-w</a> (Accessed: 11 December 2026).</span>
+
+<span id="ref4">Zhang, J. (2008) <i>PEM fuel cell electrocatalysts and catalyst layers: fundamentals and applications</i>. London: Springer. Available at: <a href="https://springer.com/book/10.1007/978-1-84800-936-3" target="_blank">https://springer.com/book/10.1007/978-1-84800-936-3</a> (Accessed: 11 December 2026).</span>
+</pre>
+</p>
+
+</body>
+</html>
+
+

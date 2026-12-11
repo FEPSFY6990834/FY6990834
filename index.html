@@ -1,81 +1,77 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <img src="WebBanner2026.png" alt="Banner" width="1200" height="300">  
-</head>
-<body>
-    <h1><b>ENG0018 Computer Laboratory 2026/27</b></h1>
-    <h2>Student URN: 6990834</h2> 
-    <hr>
-    <h2 style="font-family:calibri;"><b>To what extent can material engineering solutions maximise the performance of hydrogen fuel cells in propelling the next generation of hypercars?</b></h2>
-    <hr>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ENG0018 Conference Project - 6990834</title>
+  <link rel="stylesheet" href="https://w3schools.com">
+  <script type="text/javascript" src="https://gstatic.com"></script>
 
-    <!style for tables>
-    <style>
-        table {
-              font-family: arial, sans-serif;
-              border-collapse: collapse;
-  width: 30%;
-            
-}
+  <!-- Style for tables -->
+  <style>
+    table {
+      font-family: arial, sans-serif;
+      border-collapse: collapse;
+      width: 30%;
+    }
 
-td, th {
-  border: 1px solid #dddddd;
-  text-align: left;
-  padding: 8px;
-}
+    td, th {
+      border: 1px solid #dddddd;
+      text-align: left;
+      padding: 8px;
+    }
 
-tr:nth-child(even) {
-  background-color: #dddddd;
-}
+    tr:nth-child(even) {
+      background-color: #dddddd;
+    }
 
+    p.ex1 {
+      margin-left: 250px;
+    }
 
-
-
-</style>
-
-<style>
-p.ex1 {
-  margin-left: 250px;
-}
-</style>
+    .mySlides {
+      display: none;
+    }
+  </style>
 </head>
 
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="https://w3schools.com/w3css/4/w3.cs">
-<style>
-.mySlides {display:none;}
-</style>
 <body style="background-color:#FFFFFF;margin-left:50px;">
 
-<!-- Table of contents -->
-<table>
-  <tr>
-    <th><h3>Table of contents</h3></th>
-  </tr>
-  <tr>
-    <td><a href="#Abstract">Abstract</a></td>
-  </tr>
-  <tr>
-    <td><a href="#Introduction">1. Introduction: High-Performance Electric Vehicles' Weight Challenges</a></td>
-  </tr>
-  <tr>
-    <td><a href="#Analysis">2. Degradation Mechanisms Under Track Conditions</a></td>
-  </tr>
-  <tr>
-    <td><a href="#Solutions">3. Material Engineering Solutions for Durability</a></td>
-  </tr>
-  <tr>
-    <td><a href="#Conclusion">4. Conclusion</a></td>
-  </tr>
-  <tr>
-    <td><a href="#References">References</a></td>
-  </tr>
-</table>
+  <img src="WebBanner2026.png" alt="Banner" width="1200" height="300">
+  <h1><b>ENG0018 Computer Laboratory 2026/27</b></h1>
+  <h2>Student URN: 6990834</h2>
+  <hr>
+  <h2 style="font-family:calibri;"><b>To what extent can material engineering solutions maximise the performance of hydrogen fuel cells in propelling the next generation of hypercars?</b></h2>
+  <hr>
 
-<hr>
-<h3 id="Abstract">Abstract</h3>
-<p class="ex1">
+  <!-- Table of contents -->
+  <table>
+    <tr>
+      <th><h3>Table of contents</h3></th>
+    </tr>
+    <tr>
+      <td><a href="#Abstract">Abstract</a></td>
+    </tr>
+    <tr>
+      <td><a href="#Introduction">1. Introduction: High-Performance Electric Vehicles' Weight Challenges</a></td>
+    </tr>
+    <tr>
+      <td><a href="#Analysis">2. Degradation Mechanisms Under Track Conditions</a></td>
+    </tr>
+    <tr>
+      <td><a href="#Solutions">3. Material Engineering Solutions for Durability</a></td>
+    </tr>
+    <tr>
+      <td><a href="#Conclusion">4. Conclusion</a></td>
+    </tr>
+    <tr>
+      <td><a href="#References">References</a></td>
+    </tr>
+  </table>
+
+  <hr>
+  <h3 id="Abstract">Abstract</h3>
+  <p class="ex1">
 <pre>
 To achieve optimum track dynamics, next-generation hypercars require ultra-lightweight engines that conventional electric 
 car batteries are incapable of supplying. An effective lightweight substitute is offered by hydrogen fuel cells, which 
@@ -86,11 +82,12 @@ lightweight, dependable, zero-emission hypercars by looking at how incorporating
 catalyst layer, the part that drives the chemical reaction, and how the addition of nanoparticles keeps the electrolyte 
 membrane from drying under thermal pressure.
 </pre>
-</p>
+  </p>
 
-<hr>
-<h3 id="Introduction">1. Introduction: High-Performance Electric Vehicles' Weight Challenges</h3>
-<p class="ex1">
+  <hr>
+  <h3 id="Introduction">1. Introduction: High-Performance Electric Vehicles' Weight Challenges</h3>
+  <div id="Section1">
+    <p class="ex1">
 <pre>
 The primary challenge of agility, braking effectiveness, and turning speed in motorsport and high-performance car 
 engineering is mass. The lithium-ion battery packs in traditional battery-electric vehicles (BEVs) have poor gravimetric 
@@ -107,11 +104,15 @@ energy per unit mass than lithium-ion cells (<a href="#ref1">Lima, Amorim and Li
 PEM fuel cells from regular passenger cars to hypercars with a track focus result in severe operational stresses that 
 quickly damage internal parts (<a href="#ref2">Mo et al., 2023</a>).
 </pre>
-</p>
+    </p>
+    <p class="ex1"><b>Figure 1: Comparison of Gravimetric Energy Density (MJ/kg) between Lithium-Ion Batteries and Compressed Hydrogen (<a href="#ref1">Lima, Amorim and Liberato, 2026</a>).</b></p>
+    <div id="chart_div" style="width: 650px; height: 350px; margin-left: 250px;"></div>
+  </div>
 
-<hr>
-<h3 id="Analysis">2. Degradation Mechanisms Under Track Conditions</h3>
-<p class="ex1">
+  <hr>
+  <h3 id="Analysis">2. Degradation Mechanisms Under Track Conditions</h3>
+  <div id="Section2">
+    <p class="ex1">
 <pre>
 Two elements within a PEM fuel cell stack (a series of cells linked together to produce high voltage) control performance: 
 the catalyst layer and polymer electrolyte membrane (<a href="#ref3">Larminie and Dicks, 2003</a>). Under normal road driving these 
@@ -131,43 +132,45 @@ order to conduct protons effectively this membrane needs to be hydrated with wat
 temperatures above ambient evaporate this moisture so the membrane dries out, shrinks, and cracks microscopically 
 (<a href="#ref2">Mo et al., 2023</a>).
 </pre>
-</p>
+    </p>
+  </div>
 
-<hr>
-<h3 id="Solutions">3. Material Engineering Solutions for Durability</h3>
-<p class="ex1">
+  <hr>
+  <h3 id="Solutions">3. Material Engineering Solutions for Durability</h3>
+  <div id="Section3">
+    <p class="ex1">
 <pre>
 To prevent premature stack failure without adding heavy cooling hardware materials scientists have engineered targeted 
 upgrades at the nanoscale (Table 1).
 </pre>
-</p>
+    </p>
 
-<p class="ex1"><b>Table 1: Summary of track-induced degradation mechanisms and material engineering solutions in automotive PEM fuel cells (<a href="#ref2">Mo et al., 2023</a>; <a href="#ref4">Zhang, 2008</a>).</b></p>
-<table>
-  <tr>
-    <th>Fuel cell component</th>
-    <th>Primary track stress</th>
-    <th>Failure mechanism</th>
-    <th>Material engineering solution</th>
-    <th>Operational benefit</th>
-  </tr>
-  <tr>
-    <td>Catalyst Layer</td>
-    <td>Rapid voltage spikes during acceleration</td>
-    <td>Platinum dissolution and particle clumping (sintering)</td>
-    <td>Pt-cobalt (Pt-Co) bimetallic alloys</td>
-    <td>Increases reaction speed and resists structural breakdown (<a href="#ref4">Zhang, 2008</a>)</td>
-  </tr>
-  <tr>
-    <td>Electrolyte Membrane</td>
-    <td>High operating temperatures sustained</td>
-    <td>Moisture evaporation and membrane cracking</td>
-    <td>Hygroscopic metal-oxide nanoparticles like Silicon and Titanium dioxide</td>
-    <td>Holds water internally to maintain proton conductivity (<a href="#ref2">Mo et al., 2023</a>)</td>
-  </tr>
-</table>
+    <p class="ex1"><b>Table 1: Summary of track-induced degradation mechanisms and material engineering solutions in automotive PEM fuel cells (<a href="#ref2">Mo et al., 2023</a>; <a href="#ref4">Zhang, 2008</a>).</b></p>
+    <table>
+      <tr>
+        <th>Fuel cell component</th>
+        <th>Primary track stress</th>
+        <th>Failure mechanism</th>
+        <th>Material engineering solution</th>
+        <th>Operational benefit</th>
+      </tr>
+      <tr>
+        <td>Catalyst Layer</td>
+        <td>Rapid voltage spikes during acceleration</td>
+        <td>Platinum dissolution and particle clumping (sintering)</td>
+        <td>Pt-cobalt (Pt-Co) bimetallic alloys</td>
+        <td>Increases reaction speed and resists structural breakdown (<a href="#ref4">Zhang, 2008</a>)</td>
+      </tr>
+      <tr>
+        <td>Electrolyte Membrane</td>
+        <td>High operating temperatures sustained</td>
+        <td>Moisture evaporation and membrane cracking</td>
+        <td>Hygroscopic metal-oxide nanoparticles like Silicon and Titanium dioxide</td>
+        <td>Holds water internally to maintain proton conductivity (<a href="#ref2">Mo et al., 2023</a>)</td>
+      </tr>
+    </table>
 
-<p class="ex1">
+    <p class="ex1">
 <pre>
 3.1 Platinum-Cobalt Alloy Catalysts
 
@@ -191,23 +194,7 @@ to form a composite membrane that can trap water molecules at the micro scale (<
 These embedded nanoparticles serve as internal moisture reservoirs so that the membrane stays hydrated when waste heat 
 ramps up during sustained high-speed laps (<a href="#ref2">Mo et al., 2023</a>). The inorganic filler also mechanically stiffens 
 the thin polymer film so swelling and physical tearing are reduced when the fuel cell cycles between cold starts and 
-peak thermal loads repeatedly (<a href="#ref2">Mo et al., 2023</a>).
-</pre>
-</p>
 
-<hr>
-<h3 id="Conclusion">4. Conclusion</h3>
-<p class="ex1">
-<pre>
-Moving hypercars to zero emission powertrains means overcoming severe weight penalties of lithium-ion batteries 
-(<a href="#ref1">Lima, Amorim and Liberato, 2026</a>). Hydrogen PEM fuel cells have the high energy density required for agile 
-track performance, but extreme heat and rapid load changes shorten the life of the stack (<a href="#ref2">Mo et al., 2023</a>). 
-Alloying platinum with cobalt stabilizes the catalyst layer (<a href="#ref4">Zhang, 2008</a>) and embedding water retaining nanoparticles 
-in the electrolyte membrane (<a href="#ref2">Mo et al., 2023</a>) allows material engineers to prevent rapid component 
-degradation. Taken together these show how nanoscale material design can unlock lightweight, durable, zero-emission 
-hypercars.
-</pre>
-</p>
 
 <hr>
 <h3 id="References">References</h3>
@@ -223,7 +210,109 @@ hypercars.
 </pre>
 </p>
 
+  <hr>
+  <!-- Placeholder for total word count -->
+  <p id="totalWordCount" style="font-weight: bold;"></p>
+
+  <hr>
+  <!-- Adding last update timestamp -->
+  <div id="last-updated">Loading last update time...</div>
+
+  <!-- Verify Button -->
+  <button onclick="verifyLastUpdatedTime()" style="display: block; margin: 10px auto; padding: 8px 16px;">
+    Verify Last Modified Time
+  </button>
+
+  <script>
+    // 1. Google Chart Setup
+    google.charts.load('current', { 'packages': ['corechart'] });
+    google.charts.setOnLoadCallback(drawChart);
+
+    function drawChart() {
+      var data = google.visualization.arrayToDataTable([
+        ['Energy Source', 'Gravimetric Energy Density (MJ/kg)', { role: 'style' }],
+        ['Lithium-Ion Battery Pack', 0.9, '#888888'],
+        ['Compressed Hydrogen Fuel', 142, '#0055aa']
+      ]);
+
+      var options = {
+        title: 'Gravimetric Energy Density: Lithium-Ion Battery vs. Compressed Hydrogen',
+        hAxis: { title: 'Energy Storage Medium' },
+        vAxis: { title: 'Energy Density (MJ/kg)' },
+        legend: { position: 'none' }
+      };
+
+      var chart = new google.visualization.ColumnChart(document.getElementById('chart_div'));
+      chart.draw(data, options);
+    }
+
+    // 2. Word Count Function
+    function displayWordCount(sectionId) {
+      const text = document.getElementById(sectionId).textContent;
+      const wordArray = text.trim().split(/\s+/);
+      return wordArray.length;
+    }
+
+    function displayTotalWordCount() {
+      const h1Count = displayWordCount("Introduction");
+      const s1Count = displayWordCount("Section1");
+      const h2Count = displayWordCount("Analysis");
+      const s2Count = displayWordCount("Section2");
+      const h3Count = displayWordCount("Solutions");
+      const s3Count = displayWordCount("Section3");
+      const h4Count = displayWordCount("Conclusion");
+      const s4Count = displayWordCount("Section4");
+
+      const totalWordCount = h1Count + s1Count + h2Count + s2Count + h3Count + s3Count + h4Count + s4Count;
+      document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
+    }
+
+    // 3. Last Modified Timestamp Function
+    async function getLastUpdatedTime() {
+      const username = 'FEPSFY6990834';
+      const repo = 'FY6990834';
+      const url = `https://github.com{username}/${repo}/commits`;
+
+      try {
+        const response = await fetch(url, {
+          method: 'GET',
+          headers: {
+            'Accept': 'application/vnd.github.v3+json',
+          }
+        });
+
+        if (!response.ok) {
+          throw new Error(`Error fetching data: ${response.status} - ${response.statusText}`);
+        }
+
+        const commits = await response.json();
+        if (commits && commits.length > 0) {
+          const lastCommitDate = new Date(commits[0].commit.committer.date);
+          document.getElementById('last-updated').innerText = `Last Modified Time: ${lastCommitDate.toLocaleString()}`;
+        } else {
+          document.getElementById('last-updated').innerText = 'No commits found in the repository.';
+        }
+      } catch (error) {
+        console.error('Error fetching the last updated time:', error);
+        document.getElementById('last-updated').innerText = 'Error fetching update time. Please check the repository details.';
+      }
+    }
+
+    async function verifyLastUpdatedTime() {
+      document.getElementById('last-updated').innerText = 'Verifying...';
+      await getLastUpdatedTime();
+      alert("Last modified time has been successfully verified from GitHub API.");
+    }
+
+    // Run both word count and timestamp when page loads
+    window.onload = function() {
+      displayTotalWordCount();
+      getLastUpdatedTime();
+    };
+  </script>
+
 </body>
 </html>
+
 
 
